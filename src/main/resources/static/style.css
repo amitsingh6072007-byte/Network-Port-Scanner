@@ -1,0 +1,191 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #08111f;
+    color: #ffffff;
+    padding: 22px 14px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin: 15px 0 30px;
+}
+
+.logo {
+    color: #00e5ff;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #00e5ff;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #9ca3af;
+}
+
+.scanner, .results {
+    background: #142238;
+    padding: 22px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 8px;
+    color: #cbd5e1;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    background: #08111f;
+    color: white;
+    border: 1px solid #34465e;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #00e5ff;
+}
+
+.inputs {
+    display: flex;
+    gap: 14px;
+}
+
+.inputs div {
+    flex: 1;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 22px;
+    background: #00d9f5;
+    color: #06111d;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+}
+
+#message {
+    margin-top: 15px;
+    color: #00e5ff;
+    overflow-wrap: anywhere;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.stat {
+    background: #142238;
+    padding: 18px 8px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.stat h3 {
+    color: #00e5ff;
+    font-size: 27px;
+}
+
+.stat p {
+    color: #9ca3af;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 280px;
+}
+
+th, td {
+    padding: 13px 8px;
+    text-align: left;
+    border-bottom: 1px solid #34465e;
+}
+
+th {
+    color: #00e5ff;
+}
+
+.open-status {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+.closed-status {
+    color: #f87171;
+}
+
+footer {
+    text-align: center;
+    color: #94a3b8;
+    padding: 22px 5px;
+    font-size: 13px;
+}
+
+footer p {
+    margin-top: 8px;
+}
+
+@media(max-width: 480px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .scanner, .results {
+        padding: 17px;
+    }
+
+    .inputs {
+        gap: 9px;
+    }
+
+    .stats {
+        gap: 7px;
+    }
+
+    .stat h3 {
+        font-size: 23px;
+    }
+}
